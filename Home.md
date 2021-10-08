@@ -16,5 +16,4 @@
 > * "git add -A" adds all files to commit 
 > * "git commit -m "(message)"" first commit and everything is up and running
 
-* Öppna vsC genom "code ."
-
+* Open vsC with "code ."
